@@ -1,0 +1,7 @@
+spice_mix=set()
+print(f"Inital spice mix:{id(spice_mix)}")
+spice_mix.add("cumin")
+spice_mix.add("ginger")
+spice_mix.add("cardamom")
+print(f"after spice mix:{id(spice_mix)}")
+print(f"after spice mix:{spice_mix}")
